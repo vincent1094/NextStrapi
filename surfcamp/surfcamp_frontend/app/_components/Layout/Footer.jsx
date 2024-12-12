@@ -37,7 +37,7 @@ const Footer = () => {
     {
       display: "Data Protection",
       slug: "/data-protection",
-    }
+    },
   ];
 
   return (
@@ -56,16 +56,16 @@ const Footer = () => {
       </nav>
 
       <div className="footer__policies">
-          <ul className="footer__policies-nav">
-            {policies.map((policy) => (
-                <li key={policy.slug}>
-                    <Link href={policy.slug}>
-                        <p className="copy">{policy.display}</p>
-                    </Link>
-                </li>
-            ))}
-          </ul>
-      <p className="copy">© Thanh’s Surfcamp - all rights reserved</p>
+        <ul className="footer__policies-nav">
+          {policies.map((policy) => (
+            <li key={policy.slug}>
+              <Link href={policy.slug}>
+                <p className="copy">{policy.display}</p>
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <p className="copy">© Thanh’s Surfcamp - all rights reserved</p>
       </div>
     </footer>
   );

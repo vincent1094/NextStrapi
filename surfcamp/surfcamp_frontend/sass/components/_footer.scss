@@ -8,6 +8,7 @@
         justify-content: space-between;
         align-items: center;
         padding-right: 6rem;
+        margin-bottom: 3.8rem;
     }
 
     // https://codepen.io/sosuke/pen/Pjoqqp
@@ -33,6 +34,10 @@
         &-nav {
             display: flex;
             list-style: none;
+
+            & li:not(:last-of-type) {
+                margin-right: 4.3rem;
+            }
         }
     }
 }
