@@ -1,3 +1,4 @@
+/* eslint-disable react/no-unescaped-entities */
 import HeroSection from "./_components/HeroSection";
 import InfoBlock from "./_components/InfoBlock";
 
@@ -28,7 +29,7 @@ export default function Home() {
         atmosphere, [Location] sets the perfect stage for your surf adventure.
       </p>
     ),
-    button: <button className='btn btn--turquoise'>BOOK NOW</button>,
+    button: <button className='btn btn--medium btn--turquoise'>BOOK NOW</button>,
     reversed: false,
   };
   return (
