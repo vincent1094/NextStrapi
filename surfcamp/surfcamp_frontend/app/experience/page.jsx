@@ -14,7 +14,7 @@ export default function Experience() {
   const infoBlockData = {
     headline: "the experience.",
     text: (
-      <p className="copy">
+      <p className="copy ">
         At Sam’s Surfcamp, we invite you to embark on an unforgettable surfing
         adventure. Nestled in the heart of [Location] our surf camp offers an
         exhilarating experience for beginners, intermediate surfers, and
@@ -34,9 +34,10 @@ export default function Experience() {
   };
   return (
     <main>
-      <HeroSection headLine={headLine}/>
+      <HeroSection imgSrc="/assets/hero-experience.png" headLine={headLine} theme="orange"/>
       <InfoBlock data={infoBlockData}/>
       <InfoBlock data={{...infoBlockData, reversed: true}}/>
+      <InfoBlock data={infoBlockData}/>
     </main>
   );
 }
