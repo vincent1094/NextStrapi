@@ -1,7 +1,8 @@
 {
   "collectionName": "components_info_block_buttons",
   "info": {
-    "displayName": "button"
+    "displayName": "button",
+    "description": ""
   },
   "options": {},
   "attributes": {
@@ -15,7 +16,9 @@
         "turquoise",
         "orange",
         "beige"
-      ]
+      ],
+      "required": true,
+      "default": "turquoise"
     },
     "slug": {
       "type": "string",

@@ -367,6 +367,7 @@ export interface ApiInfoBlockInfoBlock extends Schema.CollectionType {
     singularName: 'info-block';
     pluralName: 'info-blocks';
     displayName: 'InfoBlock';
+    description: '';
   };
   options: {
     draftAndPublish: true;
